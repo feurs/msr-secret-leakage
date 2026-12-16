@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "checks": [
+    "addition",
+    "copy",
+    "partial deletion",
+    "complete removal",
+    "reintroduction",
+    "first-parent merge entry",
+    "persistent value",
+    "90-day eligibility"
+  ],
+  "candidate_values_published": false,
+  "first_parent_commits": 10
+}

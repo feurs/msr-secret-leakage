@@ -1,0 +1,10 @@
+\section{Threats to Validity}
+\label{sec:threats}
+
+\textit{Sampling.} Both batches come from one ranked search page. At screening, the selected projects ranged from 4,394 to 4,977 stars, substantially narrower than the search filter. The additional projects continue that sampling frame. The observed proportions describe the selected repositories, and differences between batches may reflect project composition and cutoff dates.
+
+\textit{Detection and interpretation.} Evaluations of secret scanners report both false positives and missed secrets~\cite{basak2023tools}. The contextual proposals in this study include bookkeeping digests and test inputs. Human classification remains pending. Estimating recall would require independent evidence of exposures missed by the scanner. Credential activity and revocation were outside the experiment.
+
+\textit{History and time.} First-parent snapshots omit individual side-branch states. Rewritten or unavailable history can hide earlier events. Literal byte matching can treat a fragment as a separate candidate and does not recognise transformed representations. Binary blobs, submodules and external LFS payloads are excluded. The pilot submodule case shows that a scope change can resemble removal and return. Commit timestamps do not establish publication times, and removed-only medians exclude persistent candidates.
+
+\textit{Reproducibility.} Frozen inputs, cutoffs, settings, source snapshots and result hashes support rechecking. Original pilot runtime versions were not recorded. Later repository availability and scanner-platform differences may affect reproduction. Public exports omit candidate values, so exact-value history reconstruction also requires access to repository content and candidate rediscovery or a private mapping.

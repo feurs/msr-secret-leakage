@@ -1,0 +1,51 @@
+\section{Methodology}
+\label{sec:methodology}
+
+The experiment combines candidate detection with reconstruction of repository snapshots. Collection was completed in two batches: twenty pilot repositories on 14 October 2026 and ten additional repositories on 4 November. Contextual review is a separate stage, and human decisions are still pending. Figure~\ref{fig:study-workflow} shows the procedure.
+
+\subsection{Repository selection}
+The sampling frame was a frozen page of one hundred public Python repositories returned by a ranked GitHub search. Its query restricted repository age, activity, popularity and size and excluded forks and archived projects. The thresholds required creation on or before 14 October 2024, a push and default-branch head date on or after 14 October 2025, 100--5,000 stars, at most 50,000~KiB, and at least fifty reachable commits. Candidate repositories were ordered using SHA-256 of a fixed seed and repository ID before secret scanning. The first twenty eligible projects formed the pilot. Three screened projects were excluded by the documented history criteria.
+
+The additional batch continued the same frozen order, beginning with the unused reserve at rank 24. Its target of ten projects was a workload decision fixed before scanning. Repository metadata and up to fifty reachable commits were checked against the original thresholds. Two projects had only 22 and 39 reachable commits and were excluded. Selection stopped at the tenth eligible project, before scanning began.
+
+For each selected repository, the default branch and a cutoff commit were recorded. Complete, non-shallow, single-branch Git histories were obtained locally. The cutoff, its committer date and the minimum reachable-commit count were verified for every additional project. Reachable history includes side branches and differs from the first-parent sequence used for analysis. The sampling frame and narrow popularity range make these feasibility batches unsuitable for a GitHub-wide prevalence estimate. Their cutoff dates also differ, so results are reported separately.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/study_workflow.pdf}
+\caption{Study procedure. Automated collection covers thirty repositories; contextual proposals have been prepared, while human review remains pending. Original diagram.}
+\label{fig:study-workflow}
+\end{figure}
+
+\subsection{Detection and candidate identity}
+Gitleaks 8.30.1 was used with the pilot's fixed configuration. Its Git mode examines historical patches~\cite{gitleaksdocs}. Repository-specific configurations and ignore files were overridden, inline allow comments were ignored, and built-in allowlists remained enabled. Encoded values and archive contents were not decoded or unpacked. We used the same detection settings for both batches.
+
+A scanner occurrence is one report record. Equal extracted strings within one repository form one distinct candidate, even if several files, commits or rules report them. Equal strings in different repositories remain separate units. Rule identifiers supply automatic categories; these do not establish a candidate's actual purpose. For RQ1, both occurrence counts and distinct-candidate counts are retained, and repositories with zero candidates remain in the denominator.
+
+\subsection{Search script and execution}
+The Python driver, \texttt{run\_pilot.py}, connects repository selection, Gitleaks and history analysis. It reads the saved repository manifest, prepares a local clone, checks the recorded cutoff, and calls the scanner with a fixed configuration. Gitleaks supplies the detection rules; our Python code organises its output and reconstructs candidate presence. The driver does not implement a separate secret detector.
+
+Listing~\ref{lst:gitleaks-invocation} illustrates how the Python driver assembles the arguments, launches Gitleaks and handles the exit status. \texttt{BINARY} is the pinned scanner, \texttt{CONFIG} is the study configuration, and the history options use the repository's recorded cutoff. Standard output and errors are captured in a local log.
+
+\lstinputlisting[style=studycode,float=*,
+  caption={Abbreviated Gitleaks execution in the Python driver.},
+  label={lst:gitleaks-invocation}]{listings/gitleaks_scan.py}
+
+The script requests a JSON report and sets exit code 10 for a run with findings. It accepts codes 0 and 10 and treats other codes as processing failures. It then checks that the report exists and contains a list before passing the findings to the history procedure. Raw report values are retained in private local storage; submitted summaries omit them. A separate tool, \texttt{view\_findings.py}, only displays these saved records and does not perform a new scan or test any credential against a service.
+
+\subsection{Historical events and intervals}
+The Python analysis follows first-parent snapshots up to each cutoff, including merge results. At a merge, first-parent traversal follows the first parent instead of visiting every side-branch commit~\cite{gitlogdocs}. For each discovered candidate, the script searches for its exact UTF-8 byte sequence in tracked text blobs. A blob is treated as text when its first 8,000 bytes contain no NUL byte. Submodules and external Git LFS payloads are outside this scope.
+
+First presence is the earliest analysed snapshot containing the value. First complete removal is the first later snapshot in which it is absent from all analysed files. A surviving copy therefore prevents a removal event. First return is the first presence after that removal. These events address RQ2 and RQ3; they describe the stated file scope rather than every copy of a value.
+
+Intervals use Git committer timestamps. A commit's timestamp and the time it became public can differ~\cite{bird2009}. We report candidates without observed removal separately. The removal median and quartiles use candidates with an observed first removal and no flagged timestamp anomaly in their recorded events. Quartiles use inclusive linear interpolation. The 90-day return proportion uses first removals with at least 90 days of follow-up to the cutoff and no such anomaly. The 90-day window is a study design choice.
+
+\subsection{Validation and reproducibility}
+An artificial Git history tests introduction, copying, partial deletion, complete removal, return, persistence and entry through a merge. It also tests ninety-day eligibility. This end-to-end check passed. Ten offline regression tests cover redaction, batch isolation, safe reuse of results and coverage after partial runs. The six detection and reconstruction functions were compared with their archived versions and were unchanged when batch input/output support was added.
+
+Each additional run records Python, Git and Gitleaks versions and hashes of the input manifest, scanner binary, configuration and runner. Saved successful results are reused only when the repository, cutoff and execution fingerprint match. Failed and pending projects remain visible. Public exports are checked against per-repository results, candidate dates and follow-up flags. Raw reports and candidate values stay in ignored local storage. Original pilot data remain unchanged; its original Python and Git versions were not recorded and cannot be reconstructed from the later environment.
+
+\subsection{Contextual review status}
+The original pilot has a fixed twenty-candidate review subset and AI-assisted proposals. For the additional batch, we recorded the review protocol after computing the aggregate counts and before viewing individual candidate context. We ordered the 123 candidate IDs by SHA-256 with a fixed seed and selected the first twenty. To cover all six projects with findings, we also selected the first candidate per project in that ordering. This added three distinct cases. The results distinguish the twenty selected by the hash order from the three added for project coverage.
+
+The categories are example or test, not a secret, potential secret, and uncertain. Surrounding code, comments, test assertions and use sites support the proposals; a directory name alone is insufficient. AI proposals remain separate from empty human-decision fields. They do not provide a human-validated precision estimate or measure missed secrets. No candidate was tested against a service, and no repository code was executed.

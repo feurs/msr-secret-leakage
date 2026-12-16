@@ -1,0 +1,16 @@
+{
+  "created_on_or_before": "2024-10-14",
+  "pushed_on_or_after": "2025-10-14",
+  "default_head_committer_date_on_or_after": "2025-10-14",
+  "min_stars": 100,
+  "max_stars": 5000,
+  "max_size_kib": 50000,
+  "primary_language": "Python",
+  "public": true,
+  "fork": false,
+  "archived": false,
+  "disabled": false,
+  "minimum_reachable_commits_at_cutoff": 50,
+  "history_screening": "List up to 50 commits reachable from a pinned default-branch tip via GitHub API. This is not a first-parent count.",
+  "conditions_status": "Query thresholds set before search; commit-count and branch-date thresholds set before history screening and before any secret scan."
+}

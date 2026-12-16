@@ -1,0 +1,76 @@
+% IEEE conference manuscript. Main document for Overleaf.
+% Draft status and open decisions are recorded locally in research/PAPER_WORKFLOW.md.
+\documentclass[conference]{IEEEtran}
+
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{cite}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{url}
+\usepackage{xurl}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdftitle={Potential Secrets in Public GitHub Repositories: Prevalence, Removal, and Reintroduction},
+  pdfauthor={Denis Leonov},
+  pdfsubject={Mining Software Repositories}
+}
+
+\definecolor{codebackground}{RGB}{248,250,252}
+\definecolor{codeframe}{RGB}{207,218,228}
+\definecolor{codekeyword}{RGB}{48,95,173}
+\definecolor{codestring}{RGB}{40,95,73}
+\definecolor{codenumber}{RGB}{110,124,139}
+\lstdefinestyle{studycode}{
+  language=Python,
+  basicstyle=\ttfamily\footnotesize,
+  keywordstyle=\color{codekeyword}\bfseries,
+  stringstyle=\color{codestring},
+  commentstyle=\color{codenumber}\itshape,
+  backgroundcolor=\color{codebackground},
+  frame=single, rulecolor=\color{codeframe}, framerule=0.4pt,
+  numbers=left, numberstyle=\tiny\color{codenumber}, numbersep=8pt,
+  xleftmargin=18pt, framexleftmargin=5pt, framexrightmargin=5pt,
+  aboveskip=10pt, belowskip=8pt, captionpos=b,
+  columns=fullflexible, keepspaces=true, showstringspaces=false,
+  breaklines=true, breakatwhitespace=false, tabsize=4
+}
+
+\title{Potential Secrets in Public GitHub Repositories: Prevalence, Removal, and Reintroduction}
+
+\author{
+\IEEEauthorblockN{Denis Leonov}
+\IEEEauthorblockA{\textit{Technical University of Ko\v{s}ice}}
+}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This study examines how often potential secrets occur in public GitHub repositories, how long they remain in tracked files, and whether the same value returns after removal. We used Gitleaks 8.30.1 and tracked exact values across snapshots of the default branch in twenty pilot and ten additional Python repositories. Candidates occurred in 10 of 20 pilot projects and 6 of 10 additional projects. The batches contained 55 and 123 distinct candidates, respectively. Among candidates with an observed first removal, the median interval was 127.5 days in the pilot and 79.1 days in the additional batch. The 90-day counts were one return among 37 eligible pilot removals and zero among 35 additional removals. A second pilot return occurred after 130.2 days. These are automated observations for the selected repositories. The contextual review consists of AI-assisted proposals, and human classification remains pending. A workplace migration example illustrates how keeping credentials outside Git can reduce accidental commits.
+\end{abstract}
+
+\begin{IEEEkeywords}
+secret detection, GitHub, mining software repositories, credential leakage, repository history
+\end{IEEEkeywords}
+
+\input{sections/01-introduction}
+\input{sections/02-related-work}
+\input{sections/03-methodology}
+\input{sections/04-results}
+\input{sections/05-discussion}
+\input{sections/06-threats-to-validity}
+\input{sections/07-conclusion}
+
+\section*{Data Availability}
+The project is available at \url{https://github.com/feurs/msr-secret-leakage}. It includes the sampling manifests, analysis code for the synthetic history, repository-level counts and candidate intervals without identifying details. The repository tables include projects with zero candidates. The materials also include validation records and the fictional workplace example.
+
+\section*{AI Assistance}
+Codex assisted with scripts, drafting and contextual proposals. Its proposals are recorded separately from human decisions and are not reported as completed human review.
+
+\IEEEtriggeratref{9}
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+\end{document}

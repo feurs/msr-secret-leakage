@@ -1,0 +1,1014 @@
+{
+  "schema_version": 1,
+  "collection_date": "2026-10-14",
+  "source": "GitHub connector repository search",
+  "query": "language:Python is:public fork:false archived:false created:<=2024-10-14 pushed:>=2025-10-14 stars:100..5000 size:<=50000",
+  "page": 1,
+  "per_page": 100,
+  "returned_count": 100,
+  "ranking": "Search tool default; no explicit sort parameter was available.",
+  "scope_warning": "Frozen returned search page, not the complete population of qualifying GitHub repositories.",
+  "repositories": [
+    {
+      "search_rank": 1,
+      "id": 621826122,
+      "full_name": "SCIR-HI/Huatuo-Llama-Med-Chinese",
+      "url": "https://github.com/SCIR-HI/Huatuo-Llama-Med-Chinese",
+      "default_branch": "main",
+      "size_kib": 11208,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 2,
+      "id": 20037651,
+      "full_name": "jazzband/django-silk",
+      "url": "https://github.com/jazzband/django-silk",
+      "default_branch": "master",
+      "size_kib": 7707,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 3,
+      "id": 628065950,
+      "full_name": "togethercomputer/RedPajama-Data",
+      "url": "https://github.com/togethercomputer/RedPajama-Data",
+      "default_branch": "main",
+      "size_kib": 2097,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 4,
+      "id": 3072629,
+      "full_name": "python-jsonschema/jsonschema",
+      "url": "https://github.com/python-jsonschema/jsonschema",
+      "default_branch": "main",
+      "size_kib": 3909,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 5,
+      "id": 48198706,
+      "full_name": "dschep/ntfy",
+      "url": "https://github.com/dschep/ntfy",
+      "default_branch": "master",
+      "size_kib": 9225,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 6,
+      "id": 22978655,
+      "full_name": "googlemaps/google-maps-services-python",
+      "url": "https://github.com/googlemaps/google-maps-services-python",
+      "default_branch": "master",
+      "size_kib": 1057,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 7,
+      "id": 221121871,
+      "full_name": "shibing624/text2vec",
+      "url": "https://github.com/shibing624/text2vec",
+      "default_branch": "master",
+      "size_kib": 16109,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 8,
+      "id": 12085960,
+      "full_name": "hynek/structlog",
+      "url": "https://github.com/hynek/structlog",
+      "default_branch": "main",
+      "size_kib": 6518,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 9,
+      "id": 14265145,
+      "full_name": "dpgaspar/Flask-AppBuilder",
+      "url": "https://github.com/dpgaspar/Flask-AppBuilder",
+      "default_branch": "master",
+      "size_kib": 46287,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 10,
+      "id": 2747590,
+      "full_name": "lincolnloop/python-qrcode",
+      "url": "https://github.com/lincolnloop/python-qrcode",
+      "default_branch": "main",
+      "size_kib": 992,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 11,
+      "id": 7137821,
+      "full_name": "cloudtools/troposphere",
+      "url": "https://github.com/cloudtools/troposphere",
+      "default_branch": "main",
+      "size_kib": 8253,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 12,
+      "id": 89801027,
+      "full_name": "RomelTorres/alpha_vantage",
+      "url": "https://github.com/RomelTorres/alpha_vantage",
+      "default_branch": "develop",
+      "size_kib": 1227,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 13,
+      "id": 124800162,
+      "full_name": "KaiyangZhou/deep-person-reid",
+      "url": "https://github.com/KaiyangZhou/deep-person-reid",
+      "default_branch": "master",
+      "size_kib": 9720,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 14,
+      "id": 161497742,
+      "full_name": "andrewekhalel/MLQuestions",
+      "url": "https://github.com/andrewekhalel/MLQuestions",
+      "default_branch": "master",
+      "size_kib": 72,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 15,
+      "id": 1857825,
+      "full_name": "s3tools/s3cmd",
+      "url": "https://github.com/s3tools/s3cmd",
+      "default_branch": "master",
+      "size_kib": 5358,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 16,
+      "id": 28774758,
+      "full_name": "ets-labs/python-dependency-injector",
+      "url": "https://github.com/ets-labs/python-dependency-injector",
+      "default_branch": "master",
+      "size_kib": 40990,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 17,
+      "id": 859956307,
+      "full_name": "aipotheosis-labs/aci",
+      "url": "https://github.com/aipotheosis-labs/aci",
+      "default_branch": "main",
+      "size_kib": 20937,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 18,
+      "id": 702719235,
+      "full_name": "google-deepmind/alphageometry",
+      "url": "https://github.com/google-deepmind/alphageometry",
+      "default_branch": "main",
+      "size_kib": 203,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 19,
+      "id": 20180433,
+      "full_name": "MechanicalSoup/MechanicalSoup",
+      "url": "https://github.com/MechanicalSoup/MechanicalSoup",
+      "default_branch": "main",
+      "size_kib": 778,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 20,
+      "id": 2154595,
+      "full_name": "sublimehq/package_control",
+      "url": "https://github.com/sublimehq/package_control",
+      "default_branch": "master",
+      "size_kib": 4653,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 21,
+      "id": 78880128,
+      "full_name": "ohld/igbot",
+      "url": "https://github.com/ohld/igbot",
+      "default_branch": "master",
+      "size_kib": 24491,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 22,
+      "id": 9149146,
+      "full_name": "pudo/dataset",
+      "url": "https://github.com/pudo/dataset",
+      "default_branch": "main",
+      "size_kib": 812,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 23,
+      "id": 547504,
+      "full_name": "geopy/geopy",
+      "url": "https://github.com/geopy/geopy",
+      "default_branch": "master",
+      "size_kib": 2653,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 24,
+      "id": 306357657,
+      "full_name": "PiotrMachowski/Xiaomi-cloud-tokens-extractor",
+      "url": "https://github.com/PiotrMachowski/Xiaomi-cloud-tokens-extractor",
+      "default_branch": "master",
+      "size_kib": 17777,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 25,
+      "id": 67834502,
+      "full_name": "lk-geimfari/mimesis",
+      "url": "https://github.com/lk-geimfari/mimesis",
+      "default_branch": "master",
+      "size_kib": 37009,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 26,
+      "id": 84045805,
+      "full_name": "jendrikseipp/vulture",
+      "url": "https://github.com/jendrikseipp/vulture",
+      "default_branch": "main",
+      "size_kib": 692,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 27,
+      "id": 658277588,
+      "full_name": "cvg/LightGlue",
+      "url": "https://github.com/cvg/LightGlue",
+      "default_branch": "main",
+      "size_kib": 14028,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 28,
+      "id": 681918171,
+      "full_name": "SakuraLLM/SakuraLLM",
+      "url": "https://github.com/SakuraLLM/SakuraLLM",
+      "default_branch": "main",
+      "size_kib": 295,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 29,
+      "id": 63409971,
+      "full_name": "keylase/nvidia-patch",
+      "url": "https://github.com/keylase/nvidia-patch",
+      "default_branch": "master",
+      "size_kib": 2238,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 30,
+      "id": 632823919,
+      "full_name": "Bing-su/adetailer",
+      "url": "https://github.com/Bing-su/adetailer",
+      "default_branch": "main",
+      "size_kib": 537,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 31,
+      "id": 366474401,
+      "full_name": "TakWolf/ark-pixel-font",
+      "url": "https://github.com/TakWolf/ark-pixel-font",
+      "default_branch": "master",
+      "size_kib": 13083,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 32,
+      "id": 575306900,
+      "full_name": "OpenDriveLab/UniAD",
+      "url": "https://github.com/OpenDriveLab/UniAD",
+      "default_branch": "v2.0",
+      "size_kib": 9860,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 33,
+      "id": 3587206,
+      "full_name": "pyinvoke/invoke",
+      "url": "https://github.com/pyinvoke/invoke",
+      "default_branch": "main",
+      "size_kib": 5395,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 34,
+      "id": 46906439,
+      "full_name": "diafygi/acme-tiny",
+      "url": "https://github.com/diafygi/acme-tiny",
+      "default_branch": "main",
+      "size_kib": 163,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 35,
+      "id": 776617940,
+      "full_name": "NanmiCoder/CrawlerTutorial",
+      "url": "https://github.com/NanmiCoder/CrawlerTutorial",
+      "default_branch": "main",
+      "size_kib": 10783,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 36,
+      "id": 1535009,
+      "full_name": "jazzband/tablib",
+      "url": "https://github.com/jazzband/tablib",
+      "default_branch": "master",
+      "size_kib": 2022,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 37,
+      "id": 603117527,
+      "full_name": "robusta-dev/krr",
+      "url": "https://github.com/robusta-dev/krr",
+      "default_branch": "main",
+      "size_kib": 5979,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 38,
+      "id": 5341895,
+      "full_name": "tschellenbach/Stream-Framework",
+      "url": "https://github.com/tschellenbach/Stream-Framework",
+      "default_branch": "master",
+      "size_kib": 8482,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 39,
+      "id": 745961951,
+      "full_name": "d60/twikit",
+      "url": "https://github.com/d60/twikit",
+      "default_branch": "main",
+      "size_kib": 3546,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 40,
+      "id": 514321895,
+      "full_name": "facebookincubator/AITemplate",
+      "url": "https://github.com/facebookincubator/AITemplate",
+      "default_branch": "main",
+      "size_kib": 6881,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 41,
+      "id": 12153248,
+      "full_name": "cookiecutter-flask/cookiecutter-flask",
+      "url": "https://github.com/cookiecutter-flask/cookiecutter-flask",
+      "default_branch": "master",
+      "size_kib": 3442,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 42,
+      "id": 162690887,
+      "full_name": "strawberry-graphql/strawberry",
+      "url": "https://github.com/strawberry-graphql/strawberry",
+      "default_branch": "main",
+      "size_kib": 20283,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 43,
+      "id": 533451541,
+      "full_name": "nateraw/stable-diffusion-videos",
+      "url": "https://github.com/nateraw/stable-diffusion-videos",
+      "default_branch": "main",
+      "size_kib": 10213,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 44,
+      "id": 41629359,
+      "full_name": "motioneye-project/motioneye",
+      "url": "https://github.com/motioneye-project/motioneye",
+      "default_branch": "dev",
+      "size_kib": 37112,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 45,
+      "id": 60844169,
+      "full_name": "NewFuture/DDNS",
+      "url": "https://github.com/NewFuture/DDNS",
+      "default_branch": "master",
+      "size_kib": 2764,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 46,
+      "id": 86409009,
+      "full_name": "OTRF/ThreatHunter-Playbook",
+      "url": "https://github.com/OTRF/ThreatHunter-Playbook",
+      "default_branch": "main",
+      "size_kib": 37560,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 47,
+      "id": 117741,
+      "full_name": "carltongibson/django-filter",
+      "url": "https://github.com/carltongibson/django-filter",
+      "default_branch": "main",
+      "size_kib": 2624,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 48,
+      "id": 553679010,
+      "full_name": "initialcommit-com/git-sim",
+      "url": "https://github.com/initialcommit-com/git-sim",
+      "default_branch": "main",
+      "size_kib": 21960,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 49,
+      "id": 4333252,
+      "full_name": "Guake/guake",
+      "url": "https://github.com/Guake/guake",
+      "default_branch": "master",
+      "size_kib": 7898,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 50,
+      "id": 193729073,
+      "full_name": "dataabc/weibo-crawler",
+      "url": "https://github.com/dataabc/weibo-crawler",
+      "default_branch": "master",
+      "size_kib": 507,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 51,
+      "id": 785446833,
+      "full_name": "openai/simple-evals",
+      "url": "https://github.com/openai/simple-evals",
+      "default_branch": "main",
+      "size_kib": 110,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 52,
+      "id": 7918530,
+      "full_name": "offu/WeRoBot",
+      "url": "https://github.com/offu/WeRoBot",
+      "default_branch": "master",
+      "size_kib": 1441,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 53,
+      "id": 1206729,
+      "full_name": "hhatto/autopep8",
+      "url": "https://github.com/hhatto/autopep8",
+      "default_branch": "main",
+      "size_kib": 4027,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 54,
+      "id": 382255591,
+      "full_name": "THZoria/NX_Firmware",
+      "url": "https://github.com/THZoria/NX_Firmware",
+      "default_branch": "main",
+      "size_kib": 1056,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 55,
+      "id": 120960730,
+      "full_name": "pythonguis/pythonguis-examples",
+      "url": "https://github.com/pythonguis/pythonguis-examples",
+      "default_branch": "main",
+      "size_kib": 12306,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 56,
+      "id": 113111650,
+      "full_name": "Yelp/detect-secrets",
+      "url": "https://github.com/Yelp/detect-secrets",
+      "default_branch": "master",
+      "size_kib": 2174,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 57,
+      "id": 577429312,
+      "full_name": "promptslab/Promptify",
+      "url": "https://github.com/promptslab/Promptify",
+      "default_branch": "main",
+      "size_kib": 2917,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 58,
+      "id": 684980325,
+      "full_name": "turboderp-org/exllamav2",
+      "url": "https://github.com/turboderp-org/exllamav2",
+      "default_branch": "master",
+      "size_kib": 22269,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 59,
+      "id": 42395733,
+      "full_name": "phodal/awesome-iot",
+      "url": "https://github.com/phodal/awesome-iot",
+      "default_branch": "master",
+      "size_kib": 1643,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 60,
+      "id": 730033775,
+      "full_name": "joanrod/star-vector",
+      "url": "https://github.com/joanrod/star-vector",
+      "default_branch": "main",
+      "size_kib": 6606,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 61,
+      "id": 35882519,
+      "full_name": "spec-first/connexion",
+      "url": "https://github.com/spec-first/connexion",
+      "default_branch": "main",
+      "size_kib": 16700,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 62,
+      "id": 321753299,
+      "full_name": "huggingface/autotrain-advanced",
+      "url": "https://github.com/huggingface/autotrain-advanced",
+      "default_branch": "main",
+      "size_kib": 10245,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 63,
+      "id": 11407567,
+      "full_name": "audreyfeldroy/cookiecutter-pypackage",
+      "url": "https://github.com/audreyfeldroy/cookiecutter-pypackage",
+      "default_branch": "main",
+      "size_kib": 1470,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 64,
+      "id": 2742985,
+      "full_name": "andreafrancia/trash-cli",
+      "url": "https://github.com/andreafrancia/trash-cli",
+      "default_branch": "master",
+      "size_kib": 2834,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 65,
+      "id": 142263436,
+      "full_name": "openscopeproject/InteractiveHtmlBom",
+      "url": "https://github.com/openscopeproject/InteractiveHtmlBom",
+      "default_branch": "master",
+      "size_kib": 693,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 66,
+      "id": 719367294,
+      "full_name": "VRSEN/agency-swarm",
+      "url": "https://github.com/VRSEN/agency-swarm",
+      "default_branch": "main",
+      "size_kib": 41699,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 67,
+      "id": 108595093,
+      "full_name": "joeyism/linkedin_scraper",
+      "url": "https://github.com/joeyism/linkedin_scraper",
+      "default_branch": "master",
+      "size_kib": 4252,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 68,
+      "id": 643405499,
+      "full_name": "kyegomez/tree-of-thoughts",
+      "url": "https://github.com/kyegomez/tree-of-thoughts",
+      "default_branch": "main",
+      "size_kib": 6790,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 69,
+      "id": 36830211,
+      "full_name": "Oros42/IMSI-catcher",
+      "url": "https://github.com/Oros42/IMSI-catcher",
+      "default_branch": "master",
+      "size_kib": 456,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 70,
+      "id": 12398170,
+      "full_name": "tmux-python/tmuxp",
+      "url": "https://github.com/tmux-python/tmuxp",
+      "default_branch": "master",
+      "size_kib": 13278,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 71,
+      "id": 734597325,
+      "full_name": "linsomniac/spotify_to_ytmusic",
+      "url": "https://github.com/linsomniac/spotify_to_ytmusic",
+      "default_branch": "main",
+      "size_kib": 5529,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 72,
+      "id": 807860806,
+      "full_name": "fixie-ai/ultravox",
+      "url": "https://github.com/fixie-ai/ultravox",
+      "default_branch": "main",
+      "size_kib": 2557,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 73,
+      "id": 830063170,
+      "full_name": "GuanYixuan/pyJianYingDraft",
+      "url": "https://github.com/GuanYixuan/pyJianYingDraft",
+      "default_branch": "main",
+      "size_kib": 4652,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 74,
+      "id": 266072656,
+      "full_name": "dw-0/kiauh",
+      "url": "https://github.com/dw-0/kiauh",
+      "default_branch": "master",
+      "size_kib": 2173,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 75,
+      "id": 3080613,
+      "full_name": "shapely/shapely",
+      "url": "https://github.com/shapely/shapely",
+      "default_branch": "main",
+      "size_kib": 5993,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 76,
+      "id": 838093526,
+      "full_name": "JoshuaC215/agent-service-toolkit",
+      "url": "https://github.com/JoshuaC215/agent-service-toolkit",
+      "default_branch": "main",
+      "size_kib": 3293,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 77,
+      "id": 35363625,
+      "full_name": "Ulauncher/Ulauncher",
+      "url": "https://github.com/Ulauncher/Ulauncher",
+      "default_branch": "main",
+      "size_kib": 11523,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 78,
+      "id": 64534859,
+      "full_name": "cirosantilli/linux-kernel-module-cheat",
+      "url": "https://github.com/cirosantilli/linux-kernel-module-cheat",
+      "default_branch": "master",
+      "size_kib": 11686,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 79,
+      "id": 148272708,
+      "full_name": "midoks/mdserver-web",
+      "url": "https://github.com/midoks/mdserver-web",
+      "default_branch": "master",
+      "size_kib": 27445,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 80,
+      "id": 249959615,
+      "full_name": "extremecoders-re/pyinstxtractor",
+      "url": "https://github.com/extremecoders-re/pyinstxtractor",
+      "default_branch": "master",
+      "size_kib": 74,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 81,
+      "id": 162334160,
+      "full_name": "astral-sh/python-build-standalone",
+      "url": "https://github.com/astral-sh/python-build-standalone",
+      "default_branch": "main",
+      "size_kib": 4635,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 82,
+      "id": 16258388,
+      "full_name": "volatilityfoundation/volatility3",
+      "url": "https://github.com/volatilityfoundation/volatility3",
+      "default_branch": "develop",
+      "size_kib": 10444,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 83,
+      "id": 397204262,
+      "full_name": "jonaslejon/malicious-pdf",
+      "url": "https://github.com/jonaslejon/malicious-pdf",
+      "default_branch": "main",
+      "size_kib": 199,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 84,
+      "id": 155649699,
+      "full_name": "unionai-oss/pandera",
+      "url": "https://github.com/unionai-oss/pandera",
+      "default_branch": "main",
+      "size_kib": 6238,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 85,
+      "id": 663203219,
+      "full_name": "speedyapply/JobSpy",
+      "url": "https://github.com/speedyapply/JobSpy",
+      "default_branch": "main",
+      "size_kib": 1165,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 86,
+      "id": 1248263,
+      "full_name": "novnc/websockify",
+      "url": "https://github.com/novnc/websockify",
+      "default_branch": "master",
+      "size_kib": 4806,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 87,
+      "id": 169674091,
+      "full_name": "lululxvi/deepxde",
+      "url": "https://github.com/lululxvi/deepxde",
+      "default_branch": "master",
+      "size_kib": 28438,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 88,
+      "id": 395107319,
+      "full_name": "rom1504/img2dataset",
+      "url": "https://github.com/rom1504/img2dataset",
+      "default_branch": "main",
+      "size_kib": 3968,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 89,
+      "id": 115712649,
+      "full_name": "layumi/Person_reID_baseline_pytorch",
+      "url": "https://github.com/layumi/Person_reID_baseline_pytorch",
+      "default_branch": "master",
+      "size_kib": 8120,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 90,
+      "id": 768612800,
+      "full_name": "EvolvingLMMs-Lab/lmms-eval",
+      "url": "https://github.com/EvolvingLMMs-Lab/lmms-eval",
+      "default_branch": "main",
+      "size_kib": 19085,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 91,
+      "id": 159267771,
+      "full_name": "sqlalchemy/alembic",
+      "url": "https://github.com/sqlalchemy/alembic",
+      "default_branch": "main",
+      "size_kib": 4945,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 92,
+      "id": 725956246,
+      "full_name": "open-compass/VLMEvalKit",
+      "url": "https://github.com/open-compass/VLMEvalKit",
+      "default_branch": "main",
+      "size_kib": 13560,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 93,
+      "id": 728399986,
+      "full_name": "meta-llama/PurpleLlama",
+      "url": "https://github.com/meta-llama/PurpleLlama",
+      "default_branch": "main",
+      "size_kib": 43839,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 94,
+      "id": 12777496,
+      "full_name": "pyqtgraph/pyqtgraph",
+      "url": "https://github.com/pyqtgraph/pyqtgraph",
+      "default_branch": "master",
+      "size_kib": 12765,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 95,
+      "id": 32557376,
+      "full_name": "joxeankoret/diaphora",
+      "url": "https://github.com/joxeankoret/diaphora",
+      "default_branch": "master",
+      "size_kib": 19752,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 96,
+      "id": 718792750,
+      "full_name": "cbh123/narrator",
+      "url": "https://github.com/cbh123/narrator",
+      "default_branch": "main",
+      "size_kib": 216,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 97,
+      "id": 31315021,
+      "full_name": "Kinto/kinto",
+      "url": "https://github.com/Kinto/kinto",
+      "default_branch": "main",
+      "size_kib": 34072,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 98,
+      "id": 654608,
+      "full_name": "joblib/joblib",
+      "url": "https://github.com/joblib/joblib",
+      "default_branch": "main",
+      "size_kib": 4669,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 99,
+      "id": 633174709,
+      "full_name": "moraroy/NonSteamLaunchers-On-Steam-Deck",
+      "url": "https://github.com/moraroy/NonSteamLaunchers-On-Steam-Deck",
+      "default_branch": "main",
+      "size_kib": 4051,
+      "visibility": "public",
+      "archived": false
+    },
+    {
+      "search_rank": 100,
+      "id": 68483365,
+      "full_name": "graphql-python/graphene-django",
+      "url": "https://github.com/graphql-python/graphene-django",
+      "default_branch": "main",
+      "size_kib": 1355,
+      "visibility": "public",
+      "archived": false
+    }
+  ]
+}
+

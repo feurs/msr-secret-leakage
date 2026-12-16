@@ -1,0 +1,19 @@
+\section{Related Work}
+\label{sec:related-work}
+
+\subsection{Leakage and persistence}
+Meli et al.~\cite{meli2019} studied secret leakage through public GitHub commits and a repository snapshot. They also followed detected values in default-branch content after discovery. Their work establishes prevalence and persistence as existing research topics. Our study revisits these topics in a smaller, explicitly bounded sample and reconstructs the interval from first observed presence to first complete removal.
+
+Zhou et al.~\cite{zhou2025} examined leakage across GitHub, PyPI, and WeChat. Their analysis of PyPI releases tracks whether secrets remain in later package versions. This is relevant to our temporal analysis, but release sequences and repository snapshots represent different observations. Our reintroduction question follows an exact value after it has disappeared from all analysed files on the selected branch. Neither study's leakage rate is an expected rate for our sample.
+
+\subsection{Detection and interpretation}
+SecretBench provides labelled candidate records and source context for evaluating secret detectors~\cite{basak2023secretbench}. Its distinction between candidate records and distinct values informs our choice to deduplicate exact values within repositories. However, its repository selection sought coverage of secret patterns. We therefore use it as a reference for labelling and data structure rather than as a sampling frame for prevalence.
+
+Basak et al.~\cite{basak2023tools} compared nine detection tools and examined both false positives and false negatives. Their results support checking scanner findings manually. They do not establish the accuracy of the Gitleaks version and settings used here. Our review can describe the inspected candidates, but it cannot measure how many secrets the scanner missed.
+
+Detection is only part of handling a leak. Sinha et al.~\cite{sinha2015} examined methods for detecting API keys and discussed prevention and repair in version control systems. Krause et al.~\cite{krause2023} later used a developer survey and interviews to study prevention and remediation. These works provide context for handling exposed values. Our analysis records file presence and disappearance; it does not infer developer intent, successful revocation, or the risk posed by an individual candidate.
+
+\subsection{Other artefacts and repository-mining limits}
+Secret exposure also occurs outside source files. Dahlmanns et al.~\cite{dahlmanns2023} studied private keys and API secrets in container images. Ahmed et al.~\cite{ahmed2026issues} combined candidate extraction and contextual classification to detect secrets in GitHub issue reports. These artefacts matter to the wider problem, but our current method covers tracked text files in repository history. We do not treat our counts as a measure of exposure across every artefact associated with a project.
+
+The mining method introduces further limits. Kalliamvakou et al.~\cite{kalliamvakou2014} describe how repository characteristics and uses of GitHub can affect research conclusions. Bird et al.~\cite{bird2009} explain why decentralised Git histories require careful interpretation, including the distinction between recording a commit and making it visible elsewhere. These concerns motivate documenting selection criteria, cutoff commits, and the analysed history sequence. The proposed contribution is a bounded description of same-value removal and return, rather than a claim of a representative GitHub-wide rate or an established new detection technique.

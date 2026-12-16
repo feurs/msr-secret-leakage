@@ -1,0 +1,42 @@
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{What the three measures tell us}
+For RQ1, one repository contributed about four fifths of the additional candidates. The other nine projects produced 24 candidates, spread over five projects. Test inputs and saved detector digests explain part of the concentration in the first project. Both the per-repository distribution and the context of the findings help interpret the overall count.
+
+For RQ2, the two removal medians describe candidates with a recorded disappearance. For a value still present at the cutoff, we can measure how long it was observed up to that point. Its eventual removal date is unknown. Reporting the persistent cases next to the removed-only median keeps that distinction visible. Differences in projects and candidate types may contribute to the different medians. The study design cannot attribute them to faster remediation in either batch.
+
+For RQ3, observing no return in 35 eligible additional cases gives a count for that window and sample. The pilot illustrates why a return should be interpreted against the files involved. When a tracked directory becomes a submodule, the parent repository stops including the directory's contents in its own snapshots. Restoring the directory can make a value visible again within the defined scope. That observation supports the history calculation, while whether anyone deliberately reintroduced a credential is a separate question.
+
+\subsection{Moving a workplace application into Git}
+At work, I helped move a project from a server into a Git repository. On the server, the project's \texttt{config.json} held ordinary settings and credentials together. Before putting the project in Git, we moved the credential values into a separate \texttt{credentials.json} file. This let the project keep its ordinary configuration in version control while provisioning credentials outside Git. The example is based on that experience and is separate from the thirty repositories analysed in this study. Figures~\ref{fig:credentials-example} and~\ref{fig:gitignore-example} recreate the file layout with invented values and an illustrative ignore rule.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/credentials_example.png}
+\caption{Recreated view of the local \texttt{credentials.json}. The two values are fictional.}
+\label{fig:credentials-example}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/gitignore_example.png}
+\caption{Example rule in the repository-root \texttt{.gitignore}. The leading slash matches a \texttt{credentials.json} at the repository root.}
+\label{fig:gitignore-example}
+\end{figure}
+
+The tracked configuration contains ordinary settings such as a request timeout and logging level. The local credentials file holds the values needed to authenticate. The example includes a \path{credentials.example.json} template with placeholders. Developers can use it to set up a local file, and deployments can supply their own values. The file name is an application convention. The general recommendation is to keep credentials out of code, commits and pushes, and to supply them separately at runtime.
+
+\subsection{Checks before the first push}
+A shared ignore rule tells Git to leave the untracked credentials file out of ordinary staging. Git applies ignore patterns to untracked paths, so a file that is already tracked needs separate handling~\cite{gitignoredocs}. Figure~\ref{fig:gitignore-example} uses a root-level pattern. If the application loads the file from a different directory, the rule should match that path.
+
+The command \texttt{git check-ignore -v} shows which rule applies to a local file. The command \texttt{git ls-files} checks whether Git is already tracking the path. Where available, GitHub push protection can block pushes that match enabled secret patterns~\cite{githubpushprotection}. GitHub also recommends reviewing staged changes with \texttt{git diff --cached} and using a pre-commit secret scanner~\cite{githubremoval}. These checks can catch a key left in the old configuration, source code or a renamed copy.
+
+A staging check used a temporary Git repository and the fictional data shown in the figures. The demo contained the regular configuration, the credentials template, and a local copy of that template named \texttt{credentials.json}. Git reported the ignore rule for the local copy. After staging the directory, the index contained the configuration, the template and the ignore file. This verifies the staging behaviour of the example on a clean repository. An existing repository would also need a check of tracked files and, if relevant, older commits.
+
+GitHub recommends supplying credentials separately at runtime through environment variables or a secret management service~\cite{githubremoval}. For an application that expects JSON, a deployment can create the local credentials file and restrict access to the account running the application. The ignore rule controls what Git stages. File permissions control who can read the local file.
+
+\subsection{When a value is already in Git}
+There is a practical difference between moving a value before the first commit and cleaning up a value that has already been committed. In the first case, the aim is to keep the value out of Git history. In the second, removing it from the latest files leaves earlier commits as a possible source of exposure. For an exposed credential, GitHub recommends revoking or rotating it first, then deciding whether removing sensitive data from history is also needed~\cite{githubremoval}. Any history cleanup should account for other copies and be coordinated with collaborators~\cite{githubremoval}.
+
+This difference ties the example to RQ2. If a committed key is moved out of the tracked files, the next analysed snapshot could count as a complete removal. Our measurements would establish the change in observable file contents. The team would need evidence from the credential provider or its own records to establish revocation. The repository study measures candidate history. The example and staging check illustrate one way to reduce the risk of adding new credentials to that history.

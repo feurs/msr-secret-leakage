@@ -1,0 +1,4 @@
+title = "MSR secrets pilot: pinned built-in Gitleaks rules"
+[extend]
+useDefault = true
+

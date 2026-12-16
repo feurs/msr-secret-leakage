@@ -1,0 +1,23 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Public GitHub repositories can contain more than source code. An API key, password, or private key may be committed together with configuration files or application code. Earlier research has documented these leaks and followed whether exposed values remained in repository files over time~\cite{meli2019}.
+
+Finding a suspicious value is only the first step. Secret detection tools can also report examples, placeholders, and values used in tests. Comparisons of these tools have shown that their results include both false positives and missed secrets~\cite{basak2023tools}. In this study, a scanner finding is therefore treated as a candidate that needs further inspection. Manual review considers the surrounding code and the purpose of the file. It does not establish whether a credential is active.
+
+The main interest of this study is what happens to a candidate over the repository's history. A value may stay in the files, disappear, or return in a later commit. Checking only the latest version would miss some of these changes. Looking at a single file can also be misleading: deleting a value from one location does not mean it has disappeared from the project.
+
+The study addresses three research questions:
+
+\noindent\textbf{RQ1: Prevalence and types.}\\*
+How frequently are potential secrets found in the studied repositories, and which types are most common?
+
+\noindent\textbf{RQ2: Time to removal.}\\*
+How much time passes between a candidate's first observed appearance and its complete removal from the analysed files?
+
+\noindent\textbf{RQ3: Reintroduction.}\\*
+How often does the same value return after complete removal, where does it return, and how long does this take?
+
+To answer these questions, the analysis follows exact candidate values through a defined sequence of default-branch snapshots. Copies in different files belong to the same candidate within a repository. Removal is recorded only when the value is absent from all analysed files. For reintroduction, the main observation window is 90 days after the first removal. Only cases with sufficient subsequent history enter that calculation.
+
+We analysed twenty pilot repositories and ten additional repositories drawn from the same ranked search page. All thirty were selected before scanning. The contribution is a reproducible description of how values appear, disappear and return within the analysed histories. The findings describe the selected projects. The discussion also uses a workplace migration example to explain where a team can intervene before a credential enters Git history.

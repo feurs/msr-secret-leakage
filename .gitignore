@@ -1,0 +1,8 @@
+.research-private/
+credentials.json
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+/latex-build/

@@ -1,0 +1,79 @@
+\section{Results}
+\label{sec:results}
+
+All twenty pilot projects and all ten additional projects completed successfully. Table~\ref{tab:batches} reports automated observations for the October pilot and the November batch. Human classification of the reported candidates remains pending.
+
+\begin{table}[t]
+\caption{Automated observations by collection batch. Human review remains pending.}
+\label{tab:batches}
+\centering
+\small
+\begin{tabular}{lrr}
+\hline
+Measure & Pilot & Additional \\
+\hline
+Repositories processed & 20 & 10 \\
+First-parent commits & 17,701 & 7,211 \\
+Projects with candidates & 10 & 6 \\
+Scanner occurrences & 107 & 199 \\
+Distinct candidates & 55 & 123 \\
+First complete removals & 37 & 35 \\
+Candidates present at cutoff & 18 & 88 \\
+Eligible 90-day follow-ups & 37 & 35 \\
+Returns within 90 days & 1 & 0 \\
+Returns at any follow-up & 2 & 0 \\
+Removal median, days\textsuperscript{a} & 127.5 & 79.1 \\
+\hline
+\multicolumn{3}{l}{\footnotesize\textsuperscript{a}Among candidates with observed first removal.}
+\end{tabular}
+\end{table}
+
+\subsection{RQ1: Candidate frequency and categories}
+The pilot had candidates in 10/20 projects (50\%); the additional batch had candidates in 6/10 (60\%). These fractions describe scanner output in the selected projects. They do not estimate the prevalence of confirmed leaks. Four additional projects had no candidates and were retained in the denominator.
+
+The generic category was the most frequent in both batches, with 52 of 55 pilot candidates and 83 of 123 additional candidates. The remaining pilot findings were three private-key candidates. The additional batch had 29 service-credential, eight private-key and three cloud-credential candidates. These categories come from the scanner's rules.
+
+Figure~\ref{fig:additional-candidates} shows the uneven distribution in the additional batch. E04, Yelp/detect-secrets, accounts for 99/123 candidates (80.5\%). The other five projects with findings account for 24 candidates together. A high candidate count in one project therefore has a substantial effect on the batch total.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/expansion_candidates.pdf}
+\caption{Distinct candidates in each additional repository, including zero-candidate projects. E04 contributes 99 candidates. Counts are automated and have not been validated by human review.}
+\label{fig:additional-candidates}
+\end{figure}
+
+\subsection{RQ2: First complete removal}
+We observed first removals for 37 of 55 pilot candidates and 35 of 123 additional candidates. The remaining 18 and 88 candidates, respectively, were present at the cutoff. Among candidates with observed removal, the median interval was 127.5 days in the pilot and 79.1 days in the additional batch. The middle half of those intervals ranged from 7.3 to 418.5 days in the pilot and from 9.1 to 906.0 days in the additional batch. The medians and quartiles cover only candidates with observed removal.
+
+All additional candidates were matched in the reconstructed snapshots. No candidate-event timestamp anomaly was flagged in either batch. Four adjacent commit-date inversions occur in the pilot histories, illustrating why commit dates require care even when the candidate-event intervals pass their checks.
+
+\subsection{RQ3: Return after removal}
+Two pilot candidates returned after first complete removal, after about 2.7 and 130.2 days. Only the former falls within ninety days, giving 1/37 eligible removals (2.7\%). The additional batch has 35 eligible removals and no observed return, giving 0/35 within ninety days. The difference between these small batches does not establish a change in developer behaviour or a population rate.
+
+Separate searches of 653 and 469 snapshots, respectively, confirmed both pilot return histories. In the first case, code loading the value from external storage replaced a literal. The same value later returned in the original Python file. In the second case, a directory was removed and appeared as a submodule in the next snapshot. The value returned in a Python configuration file when that directory was restored as ordinary tracked files. This second case describes presence in the parent repository's tracked files. The contents of the submodule fall outside the observation scope.
+
+\subsection{Initial contextual proposals}
+The hash-ordered subset contained eighteen E04 candidates, one E02 candidate and one E06 candidate. Table~\ref{tab:proposals} shows the AI-assisted proposals for those twenty cases and for the three cases added for project coverage.
+
+\begin{table}[t]
+\caption{AI-assisted contextual proposals; these are not completed human labels.}
+\label{tab:proposals}
+\centering
+\small
+\begin{tabular}{lrr}
+\hline
+Proposed category & Hash-ordered subset & Added cases \\
+\hline
+Not a secret & 12 & 1 \\
+Example or test & 6 & 0 \\
+Potential secret & 0 & 1 \\
+Uncertain & 2 & 1 \\
+\hline
+Total & 20 & 3 \\
+\hline
+\end{tabular}
+\end{table}
+
+The twelve proposed non-secret cases in the hash-ordered subset are values stored in \texttt{hashed\_secret} fields. The repository code stores SHA-1 digests in these fields for detector bookkeeping. Six other cases are explicit detector test inputs, identified through test assertions or fixture use. The two uncertain cases involve a private-key file and a key parameter in bundled client JavaScript.
+
+Among the targeted-only cases, one match is a Python attribute expression used as a function reference. Another value is assigned to an application-code constant and passed in a Bearer authorisation header, supporting a potential-secret proposal. A chart URL token remains uncertain. No external request was made with any value. These examples explain why scanner counts need interpretation, but the proposals do not classify the remaining candidates or establish scanner precision.
