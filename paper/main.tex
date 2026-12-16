@@ -23,6 +23,7 @@
 \definecolor{codekeyword}{RGB}{48,95,173}
 \definecolor{codestring}{RGB}{40,95,73}
 \definecolor{codenumber}{RGB}{110,124,139}
+\definecolor{repositorylink}{RGB}{0,84,166}
 \lstdefinestyle{studycode}{
   language=Python,
   basicstyle=\ttfamily\footnotesize,
@@ -65,12 +66,9 @@ secret detection, GitHub, mining software repositories, credential leakage, repo
 \input{sections/07-conclusion}
 
 \section*{Data Availability}
-The project is available at \url{https://github.com/feurs/msr-secret-leakage}. It includes the sampling manifests, analysis code for the synthetic history, repository-level counts and candidate intervals without identifying details. The repository tables include projects with zero candidates. The materials also include validation records and the fictional workplace example.
+The project is available at \textcolor{repositorylink}{\url{https://github.com/feurs/msr-secret-leakage}}. It includes the sampling manifests, analysis code for the synthetic history, repository-level counts and candidate intervals without identifying details. The repository tables include projects with zero candidates. The materials also include validation records and the fictional workplace example.
 
-\section*{AI Assistance}
-Codex assisted with scripts, drafting and contextual proposals. Its proposals are recorded separately from human decisions and are not reported as completed human review.
-
-\IEEEtriggeratref{9}
+\IEEEtriggeratref{12}
 \bibliographystyle{IEEEtran}
 \bibliography{references}
 \end{document}
